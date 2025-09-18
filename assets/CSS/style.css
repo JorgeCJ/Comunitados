@@ -1,0 +1,49 @@
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #ffffff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px #00000055;
+    }
+
+    #phrases {
+      background-color: #ffffffcc;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      font-size: 1.2em;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      margin-bottom: 30px;
+    }
+
+    .btn-discord {
+      background-color: #5865F2;
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.1em;
+      transition: background-color 0.3s;
+    }
+
+    .btn-discord:hover {
+      background-color: #4752C4;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9em;
+      color: #fff;
+    }
